@@ -13,7 +13,7 @@ All OPSWAT Metadefender Public API v2 endpoints are supported that integrate wit
 The OPSWAT Metadefender Public API v3 [IP Reputation Service](https://www.metadefender.com/public-api#!/ip-reputation) endpoint is supported as it integrates with installed [Maltego] entities.
 
 
-## Rate Limit
+### Rate Limit
 
 The [rate limit](https://www.metadefender.com/public-api#!/limits) is supported.
 
