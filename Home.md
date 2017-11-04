@@ -19,9 +19,9 @@ The [rate limit](https://www.metadefender.com/public-api#!/limits) is supported.
 
 #### Custom Entities
 
-The "Link Analysis" cmlh.linkAnalysis hidden entity is added to support the threat et al flags.
+The "Link Analysis" `cmlh.linkAnalysis` hidden entity is added to support the threat et al flags.
 
-The "File Name" opswat.file hidden entity is added to support the `[file_info]``[display_name]` JSON name/value pair.
+The "File Name" `opswat.file` hidden entity is added to support the `[file_info]` `[display_name]` JSON name/value pair.
 
 ### Maltego Transform Seed
 The Maltego Transform Seed is hosted at [`https://cetas.paterva.com/TDS/runner/showseed/Metadefender`](https://cetas.paterva.com/TDS/runner/showseed/Metadefender)
