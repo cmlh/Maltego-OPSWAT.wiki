@@ -32,12 +32,12 @@ All OPSWAT Metadefender Public API v2 endpoints are supported that integrate wit
 
 #### API v3
 All OPSWAT Metadefender Public API v3 endpoints are supported that integrate with installed [Maltego] entities and includes the following:
-1. From "_IPv4 Address_" `maltego.IPAddress` To [IP Reputation Service](https://www.metadefender.com/public-api#!/ip-reputation)
+1. From "_IPv4 Address_" `maltego.IPAddress` To [IP Reputation Service](https://www.metadefender.com/public-api#!/ip-reputation) with the `file_metadata: 1` Request Header
 
 ### Maltego Entity Bookmark
 
 #### "OPSWAT Metadefender"
-* Yellow - "Unknown" returned by [IP Reputation Service](https://www.metadefender.com/public-api#!/ip-reputation)
+* Green - "Unknown" returned by [IP Reputation Service](https://www.metadefender.com/public-api#!/ip-reputation)
 * Green - "No threat detection or the file is empty." returned by [Retrieving scan reports using data hash](https://www.metadefender.com/public-api#!/retrieve_single)
 * Green - "Not Found" returned by [Retrieving scan reports using data hash](https://www.metadefender.com/public-api#!/retrieve_single)
 * ~~Orange~~ Purple - HTTP Status 429 "Too Many Requests" error returned due to exceeding [rate limit](https://www.metadefender.com/public-api#!/limits)
